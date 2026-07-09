@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Adhyayan Coaching Institute | Ahmedabad's Premium EdTech</title>
+    <meta name="description" content="Ahmedabad's Trusted Coaching Institute for GPSC, UPSC, SSC, Banking, School Coaching (Std 5-10), and Spoken English. Empowering students for academic & competitive success.">
+    <meta name="keywords" content="Adhyayan Coaching Institute, GPSC Coaching Ahmedabad, UPSC, SSC, Banking, Railway, CBSE, GSEB, Spoken English, IELTS, CAT, Memnagar Coaching">
+    <meta name="author" content="Adhyayan Coaching Institute">
+    <link rel="canonical" href="https://adhyayancoaching.com" />
+    <meta name="robots" content="index, follow">
+
+    <!-- OpenGraph Tags -->
+    <meta property="og:title" content="Adhyayan Coaching Institute | Shaping Futures">
+    <meta property="og:description" content="Premium coaching for Government Exams, School Coaching, and Competitive Aspirations in Ahmedabad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://adhyayancoaching.com">
+    <meta property="og:image" content="image_8cda4d.png">
+
+    <!-- Schema.org for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Adhyayan Coaching Institute",
+      "image": "image_8cda4d.png",
+      "url": "https://adhyayancoaching.com",
+      "telephone": "+919898333426",
+      "email": "adhyayancoachinginstitute@yahoo.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Memnagar",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://wa.me/919898333426"
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Plus Jakarta Sans for a premium tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ==========================================================================
+           CSS VARIABLES & THEMING
+           ========================================================================== */
+        :root {
+            --primary: #1e3a8a; /* Deep Royal Blue */
+            --primary-light: #3b82f6;
+            --secondary: #ffffff; /* White */
+            --accent: #f97316; /* Orange */
+            --accent-hover: #ea580c;
+            --bg-light: #f8fafc; /* Very Light Gray */
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --radius-md: 12px;
+            --radius-lg: 24px;
+        }
+
+        /* Dark Mode Variables */
+        body.dark-mode {
+            --primary: #60a5fa;
+            --secondary: #0f172a;
+            --bg-light: #020617;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --glass-bg: rgba(15, 23, 42, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        /* ==========================================================================
+           RESET & BASE STYLES
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            cursor: none; /* Custom cursor */
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            overflow-x: hidden;
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.2;
+        }
+
+        p {
+            line-height: 1.6;
+            color: var(--text-muted);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--bg-light); }
+        ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 5px; }
+
+        /* ==========================================================================
+           MICRO ANIMATIONS & UTILITIES
+           ========================================================================== */
+        /* Custom Cursor */
+        .cursor-dot {
+            width: 8px; height: 8px; background: var(--accent);
+            border-radius: 50%; position: fixed; top: 0; left: 0;
+            pointer-events: none; z-index: 9999; transform: translate(-50%, -50%);
+        }
+        .cursor-outline {
+            width: 40px; height: 40px; border: 2px solid var(--accent);
+            border-radius: 50%; position: fixed; top: 0; left: 0;
+            pointer-events: none; z-index: 9998; transform: translate(-50%, -50%);
+            transition: width 0.2s, height 0.2s, background-color 0.2s;
+        }
+
+        /* Loader */
+        .loader {
+            position: fixed; inset: 0; background: var(--bg-light);
+            z-index: 10000; display: flex; justify-content: center; align-items: center;
+            transition: opacity 0.5s ease;
+        }
+        .loader-ring {
+            width: 50px; height: 50px; border: 4px solid var(--primary-light);
+            border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite;
+        }
+
+        /* Scroll Progress */
+        .scroll-progress {
+            position: fixed; top: 0; left: 0; height: 4px; background: var(--accent);
+            z-index: 9999; width: 0%;
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0; transform: translateY(40px); transition: 0.8s all ease-out;
+        }
+        .reveal.active {
+            opacity: 1; transform: translateY(0);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block; padding: 14px 28px; border-radius: 50px;
+            font-weight: 600; font-size: 1rem; transition: var(--transition);
+            position: relative; overflow: hidden; border: none; z-index: 1;
+        }
+        .btn-primary {
+            background: var(--primary); color: #fff;
+            box-shadow: 0 10px 20px -10px var(--primary);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px); box-shadow: 0 15px 25px -10px var(--primary);
+        }
+        .btn-accent {
+            background: var(--accent); color: #fff;
+            box-shadow: 0 10px 20px -10px var(--accent);
+        }
+        .btn-accent:hover {
+            background: var(--accent-hover); transform: translateY(-3px);
+        }
+        .btn-outline {
+            background: transparent; color: var(--text-main); border: 2px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+        }
+        .btn-outline:hover {
+            border-color: var(--primary); color: var(--primary);
+        }
+        /* Ripple Effect */
+        .ripple {
+            position: absolute; background: rgba(255, 255, 255, 0.3); border-radius: 50%;
+            transform: scale(0); animation: ripple-anim 0.6s linear; pointer-events: none;
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        @keyframes ripple-anim { to { transform: scale(4); opacity: 0; } }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-15px); } 100% { transform: translateY(0px); } }
+        @keyframes blob { 0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; } 50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; } }
+
+        /* Container */
+        .container {
+            max-width: 1280px; margin: 0 auto; padding: 0 24px; width: 100%;
+        }
+        .section-padding { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 15px; color: var(--primary); }
+        .section-header p { font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+        /* ==========================================================================
+           NAVBAR
+           ========================================================================== */
+        nav {
+            position: fixed; width: 100%; top: 0; z-index: 1000;
+            transition: var(--transition); padding: 20px 0;
+        }
+        nav.scrolled {
+            padding: 10px 0; background: var(--glass-bg); backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--glass-border); box-shadow: var(--glass-shadow);
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo img { height: 40px; width: auto; object-fit: contain; }
+        .logo-text { font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+        .nav-links { display: flex; gap: 30px; align-items: center; }
+        .nav-links a { font-weight: 500; font-size: 0.95rem; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+        .dark-toggle { background: transparent; border: none; font-size: 1.2rem; color: var(--text-main); }
+        
+        .mobile-menu-btn { display: none; font-size: 1.5rem; background: none; border: none; color: var(--text-main); }
+
+        /* ==========================================================================
+           HERO SECTION
+           ========================================================================== */
+        .hero {
+            min-height: 100vh; display: flex; align-items: center; position: relative;
+            padding-top: 80px; overflow: hidden;
+        }
+        /* Background Mesh/Blobs */
+        .hero-bg-1 {
+            position: absolute; top: -10%; left: -10%; width: 500px; height: 500px;
+            background: radial-gradient(circle, var(--primary-light) 0%, transparent 70%);
+            opacity: 0.15; filter: blur(60px); animation: float 10s infinite ease-in-out;
+        }
+        .hero-bg-2 {
+            position: absolute; bottom: 10%; right: -5%; width: 400px; height: 400px;
+            background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+            opacity: 0.15; filter: blur(60px); animation: float 8s infinite reverse ease-in-out;
+        }
+        
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; z-index: 2; position: relative; }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .gradient-text { background: linear-gradient(135deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .typewriter { display: inline-block; min-width: 10px; border-right: 3px solid var(--accent); animation: blink 0.75s step-end infinite; }
+        @keyframes blink { 50% { border-color: transparent; } }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 40px; font-weight: 400; }
+        .hero-btns { display: flex; gap: 20px; }
+        
+        .hero-visual { position: relative; height: 500px; }
+        .hero-shape {
+            position: absolute; width: 100%; height: 100%; background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            animation: blob 15s infinite; opacity: 0.1; z-index: 1;
+        }
+        .hero-img {
+            position: absolute; width: 80%; height: auto; border-radius: var(--radius-lg); z-index: 2;
+            top: 50%; left: 50%; transform: translate(-50%, -50%); box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .floating-card {
+            position: absolute; background: var(--glass-bg); backdrop-filter: blur(12px); border: 1px solid var(--glass-border);
+            padding: 15px 25px; border-radius: var(--radius-md); box-shadow: var(--glass-shadow); z-index: 3; animation: float 4s infinite ease-in-out;
+        }
+        .fc-1 { top: 20%; left: 0; }
+        .fc-2 { bottom: 20%; right: -20px; animation-delay: 2s; }
+        .fc-icon { font-size: 1.5rem; color: var(--accent); margin-bottom: 5px; }
+        .fc-val { font-size: 1.5rem; font-weight: 700; color: var(--text-main); }
+        .fc-label { font-size: 0.8rem; color: var(--text-muted); }
+
+        /* ==========================================================================
+           COURSES SECTION
+           ========================================================================== */
+        .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .course-card {
+            background: var(--glass-bg); backdrop-filter: blur(10px); border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg); padding: 30px; transition: var(--transition);
+            position: relative; overflow: hidden;
+        }
+        .course-card:hover { transform: translateY(-10px); box-shadow: var(--glass-shadow); border-color: var(--primary-light); }
+        .course-icon {
+            width: 60px; height: 60px; background: rgba(30, 58, 138, 0.1); border-radius: 50%;
+            display: flex; justify-content: center; align-items: center; font-size: 1.5rem; color: var(--primary);
+            margin-bottom: 20px; transition: var(--transition);
+        }
+        .course-card:hover .course-icon { background: var(--primary); color: #fff; }
+        .course-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+        .course-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+        .tag { background: var(--bg-light); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; color: var(--primary); border: 1px solid var(--glass-border);}
+        
+        /* ==========================================================================
+           FEATURES SECTION
+           ========================================================================== */
+        .features-section { position: relative; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .feat-box {
+            padding: 30px 20px; text-align: center; border-radius: var(--radius-md);
+            background: transparent; border: 1px solid transparent; transition: var(--transition);
+        }
+        .feat-box:hover {
+            background: var(--glass-bg); border-color: var(--glass-border); box-shadow: var(--glass-shadow);
+            transform: scale(1.05);
+        }
+        .feat-box i { font-size: 2.5rem; color: var(--accent); margin-bottom: 15px; }
+        .feat-box h4 { margin-bottom: 10px; font-size: 1.1rem; }
+
+        /* ==========================================================================
+           WHY CHOOSE US / TIMELINE
+           ========================================================================== */
+        .why-us-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .timeline { border-left: 2px solid var(--primary-light); padding-left: 30px; margin-top: 30px; }
+        .tl-item { position: relative; margin-bottom: 30px; }
+        .tl-item::before {
+            content: ''; position: absolute; left: -37px; top: 0; width: 12px; height: 12px;
+            background: var(--accent); border-radius: 50%; border: 4px solid var(--bg-light);
+        }
+        .tl-item h4 { font-size: 1.2rem; color: var(--primary); margin-bottom: 5px; }
+        
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .stat-card {
+            background: linear-gradient(135deg, var(--primary), #111827); color: white;
+            padding: 30px; border-radius: var(--radius-lg); text-align: center;
+        }
+        .stat-card h3 { font-size: 2.5rem; margin-bottom: 5px; color: var(--accent); }
+
+        /* ==========================================================================
+           RESULTS SECTION
+           ========================================================================== */
+        .results-marquee-container {
+            width: 100%; overflow: hidden; padding: 20px 0; background: var(--glass-bg); border-top: 1px solid var(--glass-border); border-bottom: 1px solid var(--glass-border);
+        }
+        .results-marquee {
+            display: flex; gap: 40px; animation: marquee 20s linear infinite; width: max-content;
+        }
+        .result-card {
+            display: flex; align-items: center; gap: 15px; background: var(--bg-light); padding: 15px 25px; border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid var(--glass-border);
+        }
+        .result-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); }
+        .result-info h5 { margin: 0; font-size: 1rem; }
+        .result-info span { font-size: 0.8rem; color: var(--accent); font-weight: 700; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* ==========================================================================
+           TESTIMONIALS
+           ========================================================================== */
+        .testi-slider {
+            display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 30px; padding: 20px 0;
+            scrollbar-width: none; /* Firefox */
+        }
+        .testi-slider::-webkit-scrollbar { display: none; } /* Chrome */
+        .testi-card {
+            min-width: 350px; scroll-snap-align: center; background: var(--glass-bg); backdrop-filter: blur(10px);
+            padding: 40px; border-radius: var(--radius-lg); border: 1px solid var(--glass-border);
+        }
+        .stars { color: #eab308; margin-bottom: 15px; }
+        .testi-text { font-style: italic; margin-bottom: 20px; font-size: 1.05rem; }
+        .testi-author { display: flex; align-items: center; gap: 15px; }
+        .author-img { width: 50px; height: 50px; border-radius: 50%; }
+
+        /* ==========================================================================
+           PRICING / COURSE DETAILS
+           ========================================================================== */
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .pricing-card {
+            background: var(--secondary); border: 1px solid var(--glass-border); border-radius: var(--radius-lg);
+            padding: 40px; position: relative; transition: var(--transition);
+        }
+        .pricing-card:hover { transform: translateY(-10px); box-shadow: var(--glass-shadow); }
+        .pricing-card.popular { border-color: var(--accent); }
+        .popular-badge {
+            position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+            background: var(--accent); color: white; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 700;
+        }
+        .pricing-card ul { margin: 20px 0 30px; }
+        .pricing-card li { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .pricing-card li i { color: #10b981; }
+
+        /* ==========================================================================
+           FACULTY & GALLERY (MASONRY)
+           ========================================================================== */
+        .faculty-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .faculty-card { text-align: center; overflow: hidden; border-radius: var(--radius-lg); position: relative; }
+        .faculty-img-wrap { overflow: hidden; border-radius: var(--radius-lg); margin-bottom: 15px; position: relative; }
+        .faculty-img-wrap img { width: 100%; height: 300px; object-fit: cover; transition: transform 0.5s; }
+        .faculty-card:hover .faculty-img-wrap img { transform: scale(1.1); }
+        .fac-social { position: absolute; bottom: -50px; left: 0; width: 100%; display: flex; justify-content: center; gap: 15px; transition: 0.3s; padding-bottom: 20px;}
+        .faculty-card:hover .fac-social { bottom: 0; }
+        .fac-social a { background: white; color: var(--primary); width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        
+        .gallery-masonry { column-count: 3; column-gap: 20px; }
+        .gallery-item { break-inside: avoid; margin-bottom: 20px; border-radius: var(--radius-md); overflow: hidden; position: relative;}
+        .gallery-item img { width: 100%; display: block; transition: 0.5s; }
+        .gallery-item:hover img { transform: scale(1.05); filter: brightness(0.7); }
+        
+        /* ==========================================================================
+           PROCESS & FAQ
+           ========================================================================== */
+        .process-flex { display: flex; justify-content: space-between; position: relative; margin-top: 40px; flex-wrap: wrap; gap: 20px; }
+        .process-step { text-align: center; flex: 1; min-width: 150px; position: relative; }
+        .step-num {
+            width: 60px; height: 60px; background: var(--bg-light); border: 2px solid var(--primary); color: var(--primary);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700;
+            margin: 0 auto 15px; position: relative; z-index: 2; transition: var(--transition);
+        }
+        .process-step:hover .step-num { background: var(--primary); color: white; }
+
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-md); margin-bottom: 15px; overflow: hidden; }
+        .faq-question { padding: 20px; display: flex; justify-content: space-between; align-items: center; font-weight: 600; cursor: pointer; }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease; color: var(--text-muted); }
+        .faq-item.active .faq-answer { padding-bottom: 20px; max-height: 200px; }
+        .faq-item i { transition: transform 0.3s; }
+        .faq-item.active i { transform: rotate(180deg); }
+
+        /* ==========================================================================
+           CONTACT & FOOTER
+           ========================================================================== */
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; background: var(--glass-bg); padding: 50px; border-radius: var(--radius-lg); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); }
+        .form-group { margin-bottom: 20px; }
+        .form-control { width: 100%; padding: 15px; border: 1px solid var(--glass-border); border-radius: var(--radius-md); background: var(--bg-light); color: var(--text-main); font-family: inherit; transition: border-color 0.3s; }
+        .form-control:focus { outline: none; border-color: var(--primary); }
+        .contact-info div { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; font-size: 1.1rem; }
+        .contact-info i { width: 40px; height: 40px; background: rgba(30, 58, 138, 0.1); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; }
+        
+        .cta-section { background: linear-gradient(135deg, var(--primary), #111827); color: white; text-align: center; padding: 100px 20px; border-radius: var(--radius-lg); margin-bottom: 50px; }
+        .cta-section h2 { color: white; font-size: 3rem; margin-bottom: 20px; }
+
+        footer { background: #020617; color: #94a3b8; padding: 80px 0 20px; border-top: 1px solid #1e293b; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 50px; }
+        .footer-logo { font-size: 1.8rem; font-weight: 800; color: white; margin-bottom: 20px; display: block; }
+        .footer-col h4 { color: white; margin-bottom: 20px; font-size: 1.2rem; }
+        .footer-col ul li { margin-bottom: 10px; }
+        .footer-col ul li a:hover { color: var(--accent); padding-left: 5px; transition: 0.3s; }
+        .footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #1e293b; font-size: 0.9rem; }
+
+        /* ==========================================================================
+           FLOATING BUTTONS
+           ========================================================================== */
+        .fab-container { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 999; }
+        .fab { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: transform 0.3s; text-decoration: none; border: none; cursor: none;}
+        .fab:hover { transform: scale(1.1); }
+        .fab-wa { background: #25D366; }
+        .fab-call { background: var(--primary); }
+        .fab-top { background: var(--text-main); font-size: 1.2rem; opacity: 0; pointer-events: none; transition: 0.3s; }
+        .fab-top.visible { opacity: 1; pointer-events: auto; }
+
+        /* ==========================================================================
+           RESPONSIVE DESIGN
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .hero-grid, .why-us-grid, .contact-grid { grid-template-columns: 1fr; }
+            .hero-content { text-align: center; }
+            .hero-btns { justify-content: center; }
+            .gallery-masonry { column-count: 2; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: var(--glass-bg); backdrop-filter: blur(16px); flex-direction: column; padding: 20px; text-align: center; border-bottom: 1px solid var(--glass-border); }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .gallery-masonry { column-count: 1; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .cursor-dot, .cursor-outline { display: none; } /* Disable custom cursor on mobile */
+            * { cursor: auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor (Desktop only via CSS) -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Fullscreen Animated Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-ring"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="image_8cda4d.png" alt="Adhyayan Coaching Institute" onerror="this.onerror=null;this.src='https://content3.jdmagicbox.com/comp/ahmedabad/m1/079pxx79.xx79.170506121612.q7m1/catalogue/adhyayan-coaching-institute-memnagar-ahmedabad-tutorials-for-bba-entrance-6mlc717xzb.jpg';">
+                <!-- Fallback Text logo in case image breaks completely -->
+                <span class="logo-text" style="display:none;">ADHYAYAN</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#why-us">Why Us</a>
+                <a href="#results">Results</a>
+                <a href="#process">Admission</a>
+                <a href="#contact">Contact</a>
+                <button class="dark-toggle" id="darkToggle" aria-label="Toggle Dark Mode"><i class="fa-solid fa-moon"></i></button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-1"></div>
+        <div class="hero-bg-2"></div>
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <h1>Ahmedabad's Trusted Coaching for <br> <span class="gradient-text typewriter" id="typewriter"></span></h1>
+                <p>Empowering students through expert guidance, structured learning, and result-oriented preparation. Join the best minds to secure your future.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary btn-ripple">Apply Now</a>
+                    <a href="https://wa.me/919898333426" target="_blank" class="btn btn-outline btn-ripple"><i class="fa-brands fa-whatsapp"></i> Book Demo</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-shape"></div>
+                <!-- Unsplash premium education placeholder -->
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Students Studying" class="hero-img">
+                
+                <!-- Floating Glass Cards -->
+                <div class="floating-card fc-1">
+                    <div class="fc-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="fc-val counter" data-target="1000">0</div>
+                    <div class="fc-label">Students Selected</div>
+                </div>
+                <div class="floating-card fc-2">
+                    <div class="fc-icon"><i class="fa-solid fa-star"></i></div>
+                    <div class="fc-val">10+</div>
+                    <div class="fc-label">Years of Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Marquee (Infinite Scroll) -->
+    <div class="results-marquee-container">
+        <div class="results-marquee">
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=1" class="result-img" alt="Student"> <div class="result-info"><h5>Aarav Patel</h5><span>GPSC Rank 12</span></div></div>
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=5" class="result-img" alt="Student"> <div class="result-info"><h5>Sneha Shah</h5><span>99.9 PR (Std 10)</span></div></div>
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=3" class="result-img" alt="Student"> <div class="result-info"><h5>Rahul Desai</h5><span>IBPS PO Cleared</span></div></div>
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=4" class="result-img" alt="Student"> <div class="result-info"><h5>Priya Mehta</h5><span>IELTS 8.5 Band</span></div></div>
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=1" class="result-img" alt="Student"> <div class="result-info"><h5>Aarav Patel</h5><span>GPSC Rank 12</span></div></div>
+            <div class="result-card"><img src="https://i.pravatar.cc/100?img=5" class="result-img" alt="Student"> <div class="result-info"><h5>Sneha Shah</h5><span>99.9 PR (Std 10)</span></div></div>
+        </div>
+    </div>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Our Premium Programs</h2>
+                <p>Structured courses designed for maximum success rate. Expert-led sessions for all major exams.</p>
+            </div>
+            
+            <div class="courses-grid">
+                <!-- Card 1 -->
+                <div class="course-card reveal">
+                    <div class="course-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>Government Exams</h3>
+                    <div class="course-tags">
+                        <span class="tag">GPSC</span><span class="tag">UPSC</span><span class="tag">SSC</span>
+                        <span class="tag">Banking</span><span class="tag">Railway</span><span class="tag">LIC/Insurance</span>
+                    </div>
+                    <p>Comprehensive preparation with updated study materials, mock tests, and interview guidance.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="course-card reveal" style="transition-delay: 0.1s;">
+                    <div class="course-icon"><i class="fa-solid fa-school"></i></div>
+                    <h3>School Coaching</h3>
+                    <div class="course-tags">
+                        <span class="tag">Std 5-10</span><span class="tag">CBSE</span><span class="tag">GSEB</span>
+                    </div>
+                    <p>Building strong fundamentals for school students. Focus on conceptual clarity and board exam excellence.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="course-card reveal" style="transition-delay: 0.2s;">
+                    <div class="course-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>Language & Aptitude</h3>
+                    <div class="course-tags">
+                        <span class="tag">Spoken English</span><span class="tag">IELTS</span><span class="tag">CAT</span><span class="tag">CMAT</span>
+                    </div>
+                    <p>Master communication skills and crack top-tier management and abroad study entrance exams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding" style="background: var(--glass-bg);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Adhyayan Advantage</h2>
+                <p>Why thousands of students trust us with their careers.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feat-box reveal"><i class="fa-solid fa-chalkboard-user"></i><h4>Expert Faculty</h4></div>
+                <div class="feat-box reveal" style="transition-delay: 0.1s"><i class="fa-solid fa-file-pen"></i><h4>Regular Tests</h4></div>
+                <div class="feat-box reveal" style="transition-delay: 0.2s"><i class="fa-solid fa-laptop-code"></i><h4>Smart Classrooms</h4></div>
+                <div class="feat-box reveal" style="transition-delay: 0.3s"><i class="fa-solid fa-user-check"></i><h4>Personal Guidance</h4></div>
+                <div class="feat-box reveal" style="transition-delay: 0.4s"><i class="fa-solid fa-book-open"></i><h4>Updated Material</h4></div>
+                <div class="feat-box reveal" style="transition-delay: 0.5s"><i class="fa-solid fa-headset"></i><h4>Live Doubt Sessions</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Timeline -->
+    <section id="why-us" class="section-padding">
+        <div class="container why-us-grid">
+            <div class="reveal">
+                <h2>A Legacy of High Success Rates</h2>
+                <p style="margin-bottom: 20px;">We believe in a structured approach to learning. From the day you enroll, your goal becomes our mission.</p>
+                
+                <div class="timeline">
+                    <div class="tl-item"><h4>Concept Building</h4><p>We start from zero to build a solid foundation.</p></div>
+                    <div class="tl-item"><h4>Rigorous Practice</h4><p>Topic-wise test series and daily assignments.</p></div>
+                    <div class="tl-item"><h4>Exam Strategy</h4><p>Time management and smart answering techniques.</p></div>
+                </div>
+            </div>
+            
+            <div class="stats-grid reveal">
+                <div class="stat-card">
+                    <h3 class="counter" data-target="1000">0</h3><p>+ Students</p>
+                </div>
+                <div class="stat-card" style="background: linear-gradient(135deg, var(--accent), #9a3412);">
+                    <h3 class="counter" data-target="98">0</h3><p>% Success Rate</p>
+                </div>
+                <div class="stat-card" style="grid-column: span 2; background: var(--glass-bg); color: var(--text-main); border: 1px solid var(--glass-border);">
+                    <h3 style="color: var(--primary);">Top Ranks</h3><p>In GPSC, Banking & Board Exams</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section id="process" class="section-padding" style="background: var(--glass-bg);">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>How Admission Works</h2>
+                <p>A seamless, transparent process to get you started on your journey.</p>
+            </div>
+            <div class="process-flex reveal">
+                <div class="process-step">
+                    <div class="step-num">1</div>
+                    <h4>Inquiry</h4>
+                    <p style="font-size: 0.9rem; margin-top:10px;">Contact us via phone or visit the center.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">2</div>
+                    <h4>Counseling</h4>
+                    <p style="font-size: 0.9rem; margin-top:10px;">Expert career guidance and course selection.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">3</div>
+                    <h4>Demo Lecture</h4>
+                    <p style="font-size: 0.9rem; margin-top:10px;">Attend a free session to experience our teaching.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-num">4</div>
+                    <h4>Enrollment</h4>
+                    <p style="font-size: 0.9rem; margin-top:10px;">Complete paperwork and join the batch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>What Parents & Students Say</h2>
+            </div>
+            <div class="testi-slider reveal">
+                <div class="testi-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testi-text">"The GPSC coaching is phenomenal. The faculty gives personal attention and the mock tests simulate the real exam perfectly."</p>
+                    <div class="testi-author">
+                        <img src="https://i.pravatar.cc/150?img=11" class="author-img" alt="Reviewer">
+                        <div><h5>Karan V.</h5><span>GPSC Aspirant</span></div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="testi-text">"My daughter's grades improved drastically in Std 10 GSEB after joining Adhyayan. Highly recommend their school coaching."</p>
+                    <div class="testi-author">
+                        <img src="https://i.pravatar.cc/150?img=42" class="author-img" alt="Reviewer">
+                        <div><h5>Mrs. Shah</h5><span>Parent</span></div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p class="testi-text">"Cleared IELTS with an 8 band! The spoken English and writing sessions were incredibly structured."</p>
+                    <div class="testi-author">
+                        <img src="https://i.pravatar.cc/150?img=33" class="author-img" alt="Reviewer">
+                        <div><h5>Rohan P.</h5><span>IELTS Student</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section-padding" style="background: var(--glass-bg);">
+        <div class="container faq-container">
+            <div class="section-header reveal">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-item active reveal">
+                <div class="faq-question">What are the batch timings? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer"><p>We offer flexible batch timings including morning, afternoon, and evening batches to accommodate both school/college students and working professionals.</p></div>
+            </div>
+            <div class="faq-item reveal">
+                <div class="faq-question">Do you provide study materials? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer"><p>Yes, comprehensive and regularly updated study materials are provided for all courses, including worksheets, previous year papers, and custom modules.</p></div>
+            </div>
+            <div class="faq-item reveal">
+                <div class="faq-question">Is there a demo class available? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer"><p>Absolutely. We encourage students to attend a free demo lecture to experience our teaching methodology before enrolling.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium CTA -->
+    <section class="container reveal">
+        <div class="cta-section">
+            <h2>Ready to Shape Your Future?</h2>
+            <p style="color: rgba(255,255,255,0.8); margin-bottom: 30px; font-size: 1.2rem;">Admissions are now open for the upcoming batches.</p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                <a href="#contact" class="btn btn-accent btn-ripple">Apply Today</a>
+                <a href="https://wa.me/919898333426" class="btn btn-outline btn-ripple" style="color: white; border-color: rgba(255,255,255,0.3);">Whatsapp Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container contact-grid reveal">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: var(--primary);">Get In Touch</h2>
+                <p style="margin-bottom: 40px;">Have questions? Visit our center in Memnagar or drop us a message.</p>
+                
+                <div class="contact-info">
+                    <div><i class="fa-solid fa-location-dot"></i> <span>Memnagar, Ahmedabad, Gujarat</span></div>
+                    <div><i class="fa-solid fa-phone"></i> <span>+91 9898333426</span></div>
+                    <div><i class="fa-solid fa-envelope"></i> <span>adhyayancoachinginstitute@yahoo.com</span></div>
+                </div>
+
+                <!-- Google Map Placeholder (Iframe) -->
+                <div style="width: 100%; height: 250px; border-radius: var(--radius-md); overflow: hidden; margin-top: 30px;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.554378850774!2d72.53123841502758!3d23.04014908494411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84a20b0b8c61%3A0x86bd6ddb5235805e!2sMemnagar%2C%20Ahmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1689849204093!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            
+            <form onsubmit="event.preventDefault(); alert('Inquiry Sent Successfully!');">
+                <div class="form-group"><input type="text" class="form-control" placeholder="Full Name" required></div>
+                <div class="form-group"><input type="email" class="form-control" placeholder="Email Address" required></div>
+                <div class="form-group"><input type="tel" class="form-control" placeholder="Phone Number" required></div>
+                <div class="form-group">
+                    <select class="form-control" required>
+                        <option value="">Select Course...</option>
+                        <option value="gpsc">Government Exams (GPSC/UPSC)</option>
+                        <option value="school">School Coaching (Std 5-10)</option>
+                        <option value="english">Spoken English / IELTS</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group"><textarea class="form-control" rows="4" placeholder="Your Message"></textarea></div>
+                <button type="submit" class="btn btn-primary btn-ripple" style="width: 100%;">Send Enquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo">ADHYAYAN</span>
+                    <p style="margin-bottom: 20px;">Ahmedabad's premium institute for competitive and academic success. Shaping futures through dedication and expertise.</p>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="font-size: 1.5rem; color: white;"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" style="font-size: 1.5rem; color: white;"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" style="font-size: 1.5rem; color: white;"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-us">About Us</a></li>
+                        <li><a href="#process">Admission</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="#">GPSC / UPSC</a></li>
+                        <li><a href="#">Banking & SSC</a></li>
+                        <li><a href="#">Std 5-10 Board</a></li>
+                        <li><a href="#">IELTS / Spoken English</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul style="color: #94a3b8;">
+                        <li><i class="fa-solid fa-phone" style="margin-right: 10px;"></i> +91 9898333426</li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> adhyayancoachinginstitute<br>@yahoo.com</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i> Memnagar, Ahmedabad</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Adhyayan Coaching Institute. All Rights Reserved. Designed with premium standards.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <a href="https://wa.me/919898333426" target="_blank" class="fab fab-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:+919898333426" class="fab fab-call" aria-label="Call Now"><i class="fa-solid fa-phone"></i></a>
+        <button class="fab fab-top" id="scrollTopBtn" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // 1. Remove Loader
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.style.opacity = '0';
+                setTimeout(() => loader.style.display = 'none', 500);
+            }, 800); // Premium delay feel
+
+            // 2. Custom Cursor Logic
+            const cursorDot = document.querySelector('.cursor-dot');
+            const cursorOutline = document.querySelector('.cursor-outline');
+            
+            // Only attach if on desktop (avoids mobile touch bugs)
+            if (window.innerWidth > 768) {
+                window.addEventListener('mousemove', (e) => {
+                    const posX = e.clientX;
+                    const posY = e.clientY;
+                    cursorDot.style.left = `${posX}px`;
+                    cursorDot.style.top = `${posY}px`;
+                    
+                    // Add slight delay for outline (premium feel)
+                    cursorOutline.animate({
+                        left: `${posX}px`,
+                        top: `${posY}px`
+                    }, { duration: 150, fill: "forwards" });
+                });
+                
+                // Hover effects on links/buttons
+                const hoverables = document.querySelectorAll('a, button, .course-card, .feat-box');
+                hoverables.forEach(el => {
+                    el.addEventListener('mouseenter', () => {
+                        cursorOutline.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                        cursorOutline.style.backgroundColor = 'rgba(249, 115, 22, 0.2)';
+                    });
+                    el.addEventListener('mouseleave', () => {
+                        cursorOutline.style.transform = 'translate(-50%, -50%) scale(1)';
+                        cursorOutline.style.backgroundColor = 'transparent';
+                    });
+                });
+            }
+
+            // 3. Scroll Progress & Sticky Navbar & FAB Top
+            const scrollProgress = document.getElementById('scrollProgress');
+            const navbar = document.getElementById('navbar');
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+            window.addEventListener('scroll', () => {
+                let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                let scrolled = (winScroll / height) * 100;
+                scrollProgress.style.width = scrolled + "%";
+
+                if (winScroll > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+
+                if (winScroll > 500) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // 4. Dark Mode Toggle
+            const darkToggle = document.getElementById('darkToggle');
+            const body = document.body;
+            
+            // Check local storage
+            if (localStorage.getItem('theme') === 'dark') {
+                body.classList.add('dark-mode');
+                darkToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            }
+
+            darkToggle.addEventListener('click', () => {
+                body.classList.toggle('dark-mode');
+                if (body.classList.contains('dark-mode')) {
+                    localStorage.setItem('theme', 'dark');
+                    darkToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    darkToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+                }
+            });
+
+            // 5. Mobile Menu
+            const mobileBtn = document.getElementById('mobileBtn');
+            const navLinks = document.getElementById('navLinks');
+            mobileBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+            // Close mobile menu on link click
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                });
+            });
+
+            // 6. Typing Effect (Hero)
+            const typeStrings = ["Academic Success", "Competitive Exams", "Government Jobs", "Board Exams"];
+            let typeIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            const typewriterEl = document.getElementById('typewriter');
+            
+            function type() {
+                const currentString = typeStrings[typeIndex];
+                
+                if (isDeleting) {
+                    typewriterEl.textContent = currentString.substring(0, charIndex - 1);
+                    charIndex--;
+                } else {
+                    typewriterEl.textContent = currentString.substring(0, charIndex + 1);
+                    charIndex++;
+                }
+
+                let typeSpeed = isDeleting ? 50 : 100;
+
+                if (!isDeleting && charIndex === currentString.length) {
+                    typeSpeed = 2000; // Pause at end
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    typeIndex = (typeIndex + 1) % typeStrings.length;
+                    typeSpeed = 500; // Pause before typing next
+                }
+                setTimeout(type, typeSpeed);
+            }
+            type(); // Start
+
+            // 7. Intersection Observer for Scroll Reveals & Counters
+            const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        
+                        // Counter trigger
+                        if (entry.target.classList.contains('counter') || entry.target.querySelector('.counter')) {
+                            const counters = entry.target.querySelectorAll('.counter');
+                            const selfCounter = entry.target.classList.contains('counter') ? [entry.target] : counters;
+                            
+                            selfCounter.forEach(counter => {
+                                if(!counter.classList.contains('counted')) {
+                                    counter.classList.add('counted');
+                                    const target = +counter.getAttribute('data-target');
+                                    const duration = 2000; // 2 seconds
+                                    const increment = target / (duration / 16); // 60fps
+                                    
+                                    let current = 0;
+                                    const updateCounter = () => {
+                                        current += increment;
+                                        if (current < target) {
+                                            counter.innerText = Math.ceil(current);
+                                            requestAnimationFrame(updateCounter);
+                                        } else {
+                                            counter.innerText = target;
+                                        }
+                                    };
+                                    updateCounter();
+                                }
+                            });
+                        }
+                        observer.unobserve(entry.target); // Run once
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal, .counter').forEach(el => observer.observe(el));
+
+            // 8. Ripple Effect on Buttons
+            const buttons = document.querySelectorAll('.btn-ripple');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    let x = e.clientX - e.target.getBoundingClientRect().left;
+                    let y = e.clientY - e.target.getBoundingClientRect().top;
+                    let ripples = document.createElement('span');
+                    ripples.classList.add('ripple');
+                    ripples.style.left = x + 'px';
+                    ripples.style.top = y + 'px';
+                    this.appendChild(ripples);
+                    setTimeout(() => ripples.remove(), 600);
+                });
+            });
+
+            // 9. FAQ Accordion Logic
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    // Close others
+                    faqItems.forEach(other => {
+                        if (other !== item) other.classList.remove('active');
+                    });
+                    // Toggle current
+                    item.classList.toggle('active');
+                });
+            });
+
+        });
+    </script>
+</body>
+</html>
